@@ -1,5 +1,0 @@
-I am using two different stepper motor drivers, TB6560 for the smaller motors (can handle 3A max), and the DM542T for the base motors (can handle 4.5 A max).
-The code and wiring is the same for all of the motors (check out stepperWiring.jpg), and they all share the same power supply loop.
-All of the actuators combined draw 9A, so split up the motors amperage about 3A per pair of the power supply.
-
-Look at (Robotic Arm Guidebook.xlsx) for motor specifications.
