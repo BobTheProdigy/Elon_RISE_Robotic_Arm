@@ -6,6 +6,6 @@ to revitalize the arm and make some improvements.
 
 Currently, I am working on
 1. Replacing J1 and J2 with a differential (see (3D_Printing -> baseDifferential) for more details)
-2. Singularities
+2. Writing code to avoid singularities
 3. Incorporating Encoders to increase accuracy
 4. Beginning scanning plants with 3D scanner (D435i) as a replacement EE
