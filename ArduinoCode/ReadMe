@@ -1,3 +1,9 @@
-There was no code to control each of the arms, so I wrote the Python and Arduino code for teleoperation control and Inverse Kinematics with 5-DOF and 3-DOF and 6-DOF.
+I am using two different stepper motor drivers, TB6560 for the smaller motors (can handle 3A max), and the DM542T for the base motors (can handle 4.5 A max).
+The code and wiring is the same for all of the motors (check out stepperWiring.jpg), and they all share the same power supply loop.
+All of the actuators combined draw 9A, so split up the motors amperage about 3A per pair of the power supply.
+
+Look at (Robotic Arm Guidebook.xlsx) for motor specifications.
+
+Furthermore, there was no code to control each of the arms, so I wrote the Python and Arduino code for teleoperation control and Inverse Kinematics with 5-DOF and 3-DOF and 6-DOF.
 Because this is a 5-DOF robotic arm, there are some workspace limitations (cannot reach every orientation and position within the workspace).
 I have not currently done any work to avoid kinematic singularities. I am doing this as I learn about Robotic Manipulation.
