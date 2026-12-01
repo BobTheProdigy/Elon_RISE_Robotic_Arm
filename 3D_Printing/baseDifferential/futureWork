@@ -1,2 +1,6 @@
+ The reason I am replacing J1 and J2 with the differential is to make the whole arm more compact, capable of fitting in a narrower space,
+and will soon be doing the same for J4 and J5 to prevent overload on J3 as is currently a problem.
+I would like to potentially add a 6th joint in the future to help avoid workspace singularities.
+
 I still need to adapt the base differential to mount to "Elon_RISE_Robotics\3D Printing\Base Differential\differentialConnector.SLDPRT".
 It will follow the same bearing orientation as in 1M2A.
