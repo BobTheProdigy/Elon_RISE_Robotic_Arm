@@ -1,1 +1,13 @@
+There was no code to control each of the arms, so I wrote the Python and Arduino code for teleoperation control and Inverse Kinematics with 5-DOF and 3-DOF and 6-DOF.
+Because this is a 5-DOF robotic arm, there are some workspace limitations (cannot reach every orientation and position within the workspace).
+I have not currently done any work to avoid kinematic singularities. I am doing this as I learn about Robotic Manipulation.
 
+If you want to use all 5 joints, use either
+1. TeleopControl.py and roboticArmWithKeyboardInput.ino
+2. 3-axis_IK.py and roboticArmWithIK-Input-WORKS.ino
+3. 6-axis_IK_Iterative_Solving.py and roboticArmWithIK-Input-WORKS.ino
+
+Side note, you need MR_codeCode.py to use any of the other python files. The MR_codeCode is from my class's textbook:
+*Modern Robotics: Mechanics, Planning, and Control* by Lynch and Park
+
+I made a few modifications to the IK code for it to work.
