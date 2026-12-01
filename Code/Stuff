@@ -8,6 +8,6 @@ If you want to use all 5 joints, use either
 3. 6-axis_IK_Iterative_Solving.py and roboticArmWithIK-Input-WORKS.ino
 
 Side note, you need MR_codeCode.py to use any of the other python files. The MR_codeCode is from my class's textbook:
-*Modern Robotics: Mechanics, Planning, and Control* by Lynch and Park
+*Modern* Robotics: Mechanics, Planning, and Control* by Lynch and Park
 
 I made a few modifications to the IK code for it to work.
